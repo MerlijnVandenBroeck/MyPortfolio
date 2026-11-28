@@ -22,11 +22,11 @@ export const personal = {
   aboutSections: [
     { id: "background", title: "Backstory", text: "Hello there, I'm Merlijn, a game designer and producer born in 2005 and based in Aalst, Belgium.\n\nI've been playing games for as long as I can remember, but a simple radio spot a couple of years ago made me curious about creating them. I had no idea that small moment would lead me here: immersed in game development, where I get to challenge myself and put my creativity to work.", photo: "media/portraits/about-background.jpg", photoAlt: "Childhood photo of Merlijn wearing a chicken hat and a red plaid shirt." },
     { id: "hobbies", title: "Hobbies", text: "Growing up, I had two main hobbies: playing competitive football and participating in a youth organization every Sunday.\n\nAt the youth organization, I spent my Sundays playing all kinds of physical games with my peers. When I turned 16, I took on a leadership role, creating games and organizing events myself. This gave me my first real opportunities to explore my creativity and put my game design skills into practice.\n\nFootball has also been a big part of my life, teaching me the importance of teamwork, loyalty and discipline.", photo: "media/portraits/about-hobbies.jpg", photoAlt: "Football players in blue and yellow kits on the pitch during a match." },
-    { id: "random-facts", title: "Random facts", text: "I scored over 130 on an IQ test when I was younger, I've never been a coffee drinker and I have two cats. I'm also a little too addicted to chocolate and I firmly believe Comic Sans gets way more hate than it deserves.", photo: "media/portraits/about-cats.jpg", photoAlt: "An orange-and-white cat and a black-and-white cat resting together on a yellow armchair." },
+    { id: "random-facts", title: "Random Facts", text: "I scored over 130 on an IQ test when I was younger, I've never been a coffee drinker and I have two cats. I'm also a little too addicted to chocolate and I firmly believe Comic Sans gets way more hate than it deserves.", photo: "media/portraits/about-cats.jpg", photoAlt: "An orange-and-white cat and a black-and-white cat resting together on a yellow armchair." },
   ],
   aboutEnding: "Well, that's me in a nutshell! If you ever spot me at an event, don't hesitate to come say hi.",
   aboutContact: {
-    heading: "Let's get in touch!",
+    heading: "Let's Get In Touch!",
     message: "Have a question, an idea, or just want to talk games? My inbox is always open.",
   },
   contactMessage:

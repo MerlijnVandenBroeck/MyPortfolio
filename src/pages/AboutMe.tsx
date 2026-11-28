@@ -7,7 +7,7 @@ export function AboutMe() {
   const linkedIn = personal.socials.find(({ label }) => label === "LinkedIn");
   return (
     <section className="section about-page">
-      <h1>About me</h1>
+      <h1>About Me</h1>
       <AboutTimeline>
       <div className="about-stories">
         {personal.aboutSections.map((section, index) => (

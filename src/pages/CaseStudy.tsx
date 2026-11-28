@@ -10,6 +10,7 @@ export function CaseStudy() {
   return (
     <CaseStudyTemplate
       project={projects[index]}
+      previous={projects[(index - 1 + projects.length) % projects.length]}
       next={projects[(index + 1) % projects.length]}
     />
   );

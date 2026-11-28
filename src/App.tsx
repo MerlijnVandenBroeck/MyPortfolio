@@ -23,7 +23,7 @@ export default function App() {
     const project = projects.find(
       (p) => location.pathname === `/work/${p.slug}`,
     );
-    const pageTitle = project?.title ?? (location.pathname === "/about" ? "About me" : "");
+    const pageTitle = project?.title ?? (location.pathname === "/about" ? "About Me" : "");
     document.title = `${pageTitle ? pageTitle + " — " : ""}${personal.name} - Portfolio`;
   }, [location]);
   return (
