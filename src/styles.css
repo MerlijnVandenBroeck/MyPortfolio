@@ -1107,13 +1107,7 @@ footer .mono {
   position: relative;
 }
 .hero-portrait img {
-  position: absolute;
-  width: 170%;
-  max-width: none;
-  height: auto;
-  left: 50%;
-  top: 0;
-  transform: translate(-50%, -16%);
+  object-position: 50% 45%;
 }
 .portrait-placeholder {
   display: flex;

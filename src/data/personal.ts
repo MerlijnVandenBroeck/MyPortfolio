@@ -7,7 +7,7 @@ export const personal = {
   firstName,
   lastName,
   title: "Game Designer × Producer",
-  photo: "media/portraits/merlijn-suit.jpg",
+  photo: "media/portraits/merlijn-portrait.jpg",
   aboutPhoto: "media/portraits/about-campfire.jpg",
   photoAlt: "Merlijn Van den Broeck",
   about: {
